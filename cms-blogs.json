@@ -3,7 +3,7 @@
     "route": "zmn2",
     "cardname": "RAF Hospital W II",
     "progress": 20,
-    "comment": "Heeft 166 fotos. Dat is veel te veel. Verminder het aantal met ongeveer de helft",
+    "comment": "Heb het in drie delen gesplitst. Deze met 70, een nieuwe aan te maken over de huizen (28), en een derde aan te maken over de gebouwen (40)",
     "category": "gebouw",
     "language": "nederlands",
     "priority": "high"
@@ -4000,6 +4000,33 @@
     "cardname": "SK Noord 2026",
     "progress": 100,
     "comment": " Published successfully on 05/03/2026 19:58:10",
+    "category": "gebouw",
+    "language": "nederlands",
+    "priority": "online"
+  },
+  {
+    "route": "vvs",
+    "cardname": "Dorf Vogelsang",
+    "progress": 100,
+    "comment": " Published successfully on 10/11/2026 17:05:01 Published successfully on 15/12/2026 22:15:35",
+    "category": "gebouw",
+    "language": "nederlands",
+    "priority": "online"
+  },
+  {
+    "route": "vws",
+    "cardname": "Dorf Wollseifen",
+    "progress": 100,
+    "comment": " Published successfully on 15/12/2026 22:15:35",
+    "category": "gebouw",
+    "language": "nederlands",
+    "priority": "online"
+  },
+  {
+    "route": "mvs",
+    "cardname": "Burg Vogelsang",
+    "progress": 100,
+    "comment": " Published successfully on 15/12/2026 22:15:35",
     "category": "gebouw",
     "language": "nederlands",
     "priority": "online"
